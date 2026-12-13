@@ -1,0 +1,10 @@
+[project]
+name = "Alarmy"
+version = "1.0.0"
+dependencies = [
+    "flet",
+    "flet-audio",
+]
+
+[tool.flet.app]
+path = "."
